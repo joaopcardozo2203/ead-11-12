@@ -1,0 +1,14 @@
+C:\Users\447883624\Documents\atividadeEad_11_12\bin\Debug\net8.0\atividade 11-12.exe
+C:\Users\447883624\Documents\atividadeEad_11_12\bin\Debug\net8.0\atividade 11-12.deps.json
+C:\Users\447883624\Documents\atividadeEad_11_12\bin\Debug\net8.0\atividade 11-12.runtimeconfig.json
+C:\Users\447883624\Documents\atividadeEad_11_12\bin\Debug\net8.0\atividade 11-12.dll
+C:\Users\447883624\Documents\atividadeEad_11_12\bin\Debug\net8.0\atividade 11-12.pdb
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\atividade 11-12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\atividade 11-12.AssemblyInfoInputs.cache
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\atividade 11-12.AssemblyInfo.cs
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\atividade 11-12.csproj.CoreCompileInputs.cache
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\atividade 11-12.dll
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\refint\atividade 11-12.dll
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\atividade 11-12.pdb
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\atividade 11-12.genruntimeconfig.cache
+C:\Users\447883624\Documents\atividadeEad_11_12\obj\Debug\net8.0\ref\atividade 11-12.dll
